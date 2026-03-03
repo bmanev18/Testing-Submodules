@@ -1,0 +1,6 @@
+[submodule "Cryptography Fundamentals"]
+	path = Cryptography Fundamentals
+	url = git@github.com:bmanev18/intro-submodules.git
+[submodule "Logic for Security"]
+	path = Logic for Security
+	url = git@github.com:bmanev18/private-submodules.git
